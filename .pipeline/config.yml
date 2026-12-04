@@ -1,0 +1,10 @@
+# Copy to application .pipeline/config.yml; no external credentials needed.
+appName: example-team/example-service
+runMode: SCAN_ONLY
+sbom: {enabled: true, scanVulnerabilities: true}
+license: {enabled: true}
+secrets: {enabled: true}
+gitleaks: {enabled: true, failOnLeak: false}
+sast: {enabled: false}
+iac: {enabled: true, scanners: "misconfig,vuln"}
+defectDojo: {enabled: false}
