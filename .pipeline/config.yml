@@ -7,4 +7,4 @@ secrets: {enabled: true}
 gitleaks: {enabled: true, failOnLeak: false}
 sast: {enabled: false}
 iac: {enabled: true, scanners: "misconfig,vuln"}
-defectDojo: {enabled: false}
+defectDojo: {enabled: true, url: "http://localhost:8080", engagementId: 7, productName: "devsec-vm-test", engagementName: "pipeline-vm-test", tokenCredentialId: "defectdojo-api-token"}
