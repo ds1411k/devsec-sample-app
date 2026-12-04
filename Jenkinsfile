@@ -11,7 +11,7 @@
 //   checkout: [gitUrl: 'https://git.example.com/team/app.git', branch: 'main', credentialsId: 'git-read-only']
 def DEVSEC_OVERRIDES = [:]
 // Set only in an administrator-controlled job/Jenkinsfile, never from app parameters.
-def DEVSEC_POLICY_CREDENTIAL_ID = '' 
+def DEVSEC_POLICY_CREDENTIAL_ID = 'devsec-policy-sample'
 
 // Filled in by the 'Load Configuration' stage: [config: Map, plan: Map, digestRef: String]
 def DEVSEC = [:]
